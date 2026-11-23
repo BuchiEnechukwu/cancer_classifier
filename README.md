@@ -10,7 +10,7 @@ Cancer diagnosis is complex and often requires expert review of medical images. 
 This project is not a medical device, but a proof-of-concept for AI in healthcare.
 
 ## Data Source
-The data was obtained from kaggle (https://www.kaggle.com/datasets/mikeytracegod/lung-cancer-risk-dataset/data). This contained over 9GB data of scanned images of cancer, reason the datasets could not be uploaded on GitHub, since it allows for 50MB and less.
+The data was obtained from kaggle. This contained over 9GB data of scanned images of cancer, reason the datasets could not be uploaded on GitHub, since it allows for 50MB and less.
 
 ## Tools
 The tools used in this project was python on VScode. The libraries are Streamlit (for web app framework), TensorFlow / Keras (for deep learning), NumPy, Pandas, PIL (for data handling & image processing) and Joblib (for label encoding)
