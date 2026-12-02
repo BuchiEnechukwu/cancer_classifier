@@ -15,6 +15,9 @@ runs/*
 __pycache__/
 *.pyc
 .venv/
+.venv*/
+venv/
+ENV/
 
 # OS / editor
 .DS_Store

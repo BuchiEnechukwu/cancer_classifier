@@ -1,0 +1,17 @@
+# Local datasets, model files and generated results
+data/
+models/
+results/
+*.keras
+*.h5
+*.pt
+*.pkl
+
+# Python environments and temporary files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.env
